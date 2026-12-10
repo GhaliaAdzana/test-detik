@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-*: initial;
+
+  --color-white: #ffffff;
+  --color-white-dark-1: #f7f7f7;
+  --color-white-dark-2: #f0f0f0;
+
+  --color-black: #000000;
+  --color-night-black: #232323;
+  --color-black-lighter-1: #333333;
+  --color-black-lighter-2: #666666;
+  --color-black-lighter-3: #999999;
+  --color-black-lighter-4: #cccccc;
+  --color-black-lighter-5: #e6e6e6;
+
+  --color-blue: #21409a;
+  --color-blue-sky: #007cbd;
+  --color-blue-light-5: #e3f5fe;
+  --color-red: #c72026;
+  --color-red-light-1: #ed131b;
+  --color-red-dark: #870b0f;
+  --color-live: #ff3e41;
+  --color-orange-light-1: #ef672f;
+  --color-orange-light-2: #f7931d;
+  --color-yellow: #fcb715;
+  --color-yellow-light-1: #fcc43f;
+  --color-green-light-3: #75b72e;
+
+  --color-facebook: #3b5998;
+  --color-linkedin: #0077b5;
+
+  --font-sans: var(--font-montserrat), Arial, Helvetica, sans-serif;
+
+  --text-*: initial;
+  --text-xxs: 0.75rem;
+  --text-xxs--line-height: 1.0625rem;
+  --text-xs: 0.875rem;
+  --text-xs--line-height: 1.25rem;
+  --text-sm: 1rem;
+  --text-sm--line-height: 1.375rem;
+  --text-md: 1.125rem;
+  --text-md--line-height: 1.5625rem;
+  --text-lg: 1.25rem;
+  --text-lg--line-height: 1.75rem;
+  --text-xl: 1.4375rem;
+  --text-xl--line-height: 2rem;
+
+  --shadow-medium: 0 4px 8px 0 rgb(0 0 0 / 0.12);
+
+  --tracking-label: 0.48px;
+
+  --container-page: 65.875rem;
+  --container-main: 43.375rem;
+  --container-sidebar: 20.875rem;
+}
