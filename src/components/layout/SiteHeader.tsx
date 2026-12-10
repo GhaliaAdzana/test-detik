@@ -17,9 +17,60 @@ const channels = [
 
 const subChannels = ["Terpopuler", "Hoax or Not", "Suara Pembaca"];
 
+const mobileTopics = ["Pemilu 2024", "The Matchmaker"];
+
+function MobileHeader() {
+  return (
+    <div className="xl:hidden">
+      <div className="bg-white shadow-[0_2px_4px_rgb(0_0_0/0.08)]">
+        <div className="flex h-[52px] items-center gap-2 px-[18px]">
+          <button type="button" aria-label="Menu" className="shrink-0">
+            <img src="/images/icon-menu-mobile.svg" alt="" width={23} height={23} />
+          </button>
+          <Link href="/" className="min-w-0">
+            <img src="/images/logo-detikcom.webp" alt="detikcom" className="h-8 w-auto" />
+          </Link>
+          <div className="ml-auto flex shrink-0 items-center gap-4">
+            <Link href="/search" aria-label="Cari Berita">
+              <img src="/images/icon-search-mobile.svg" alt="" width={24} height={24} />
+            </Link>
+            <Link href="/" aria-label="Live">
+              <img src="/images/icon-live.svg" alt="" width={24} height={24} />
+            </Link>
+          </div>
+        </div>
+        <div className="relative">
+          <nav aria-label="Kanal" className="flex gap-4 overflow-x-auto px-[18px] pb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            {channels.map((channel) => (
+              <Link key={channel} href="/" className="shrink-0 text-xxs font-bold tracking-label text-black">
+                {channel}
+              </Link>
+            ))}
+          </nav>
+          <span className="pointer-events-none absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-white" />
+        </div>
+      </div>
+      <div className="flex flex-wrap gap-2 px-[18px] pt-3">
+        {mobileTopics.map((topic) => (
+          <Link
+            key={topic}
+            href="/"
+            className="inline-flex items-start gap-px rounded bg-white-dark-1 px-2 py-1.5 text-xxs font-semibold tracking-label text-black"
+          >
+            {topic}
+            <span className="size-1 rounded-full bg-red-light-1" />
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export default function SiteHeader() {
   return (
     <header>
+      <MobileHeader />
+      <div className="hidden xl:block">
       <Container className="flex flex-col items-center gap-4 pt-6">
         <div className="flex h-[90px] w-full items-center justify-between">
           <Link href="/" className="block w-[284px]">
@@ -63,6 +114,7 @@ export default function SiteHeader() {
           </nav>
         </div>
       </Container>
+      </div>
     </header>
   );
 }

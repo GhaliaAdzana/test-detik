@@ -10,8 +10,8 @@ type TwoColumnLayoutProps = {
 
 export default function TwoColumnLayout({ children, sidebar }: TwoColumnLayoutProps) {
   return (
-    <Container className="flex flex-col gap-6 py-6 lg:flex-row">
-      <main className="flex min-w-0 flex-1 flex-col gap-6 lg:max-w-main">{children}</main>
+    <Container className="flex flex-col gap-6 py-6 xl:flex-row">
+      <main className="flex min-w-0 flex-1 flex-col gap-6 xl:max-w-main">{children}</main>
       <Sidebar>
         {sidebar ?? (
           <>

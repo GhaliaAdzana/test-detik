@@ -2,7 +2,7 @@ import Container from "./Container";
 
 export default function Framebar() {
   return (
-    <div className="bg-white shadow-medium">
+    <div className="hidden bg-white shadow-medium xl:block">
       <Container className="flex h-[46px] items-center">
         <div className="flex items-center gap-4">
           <button type="button" className="flex items-center gap-2">
