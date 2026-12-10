@@ -22,6 +22,9 @@
   --color-red-light-1: #ed131b;
   --color-red-dark: #870b0f;
   --color-live: #ff3e41;
+  --color-navy: #020c29;
+  --color-navy-bar: #222d4e;
+  --color-schedule-line: #6e727e;
   --color-orange-light-1: #ef672f;
   --color-orange-light-2: #f7931d;
   --color-yellow: #fcb715;
@@ -32,8 +35,13 @@
   --color-linkedin: #0077b5;
 
   --font-sans: var(--font-montserrat), Arial, Helvetica, sans-serif;
+  --font-body: Helvetica, Arial, sans-serif;
 
   --text-*: initial;
+  --text-2xs: 0.6875rem;
+  --text-2xs--line-height: 1;
+  --text-schedule: 0.9375rem;
+  --text-schedule--line-height: 1.375rem;
   --text-xxs: 0.75rem;
   --text-xxs--line-height: 1.0625rem;
   --text-xs: 0.875rem;
@@ -46,6 +54,8 @@
   --text-lg--line-height: 1.75rem;
   --text-xl: 1.4375rem;
   --text-xl--line-height: 2rem;
+  --text-body: 1.125rem;
+  --text-body--line-height: 1.6875rem;
 
   --shadow-medium: 0 4px 8px 0 rgb(0 0 0 / 0.12);
 
