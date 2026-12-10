@@ -18,8 +18,8 @@ export default function RelatedNews() {
       <SectionTitle title="Berita Terkait" />
       <ul className="flex flex-wrap gap-x-[26px] gap-y-4">
         {items.map((title) => (
-          <li key={title} className="w-[334px] border-b border-black-lighter-5 pb-3">
-            <Link href="/berita/contoh-berita" className="line-clamp-2 text-xs font-semibold text-black">
+          <li key={title} className="w-full border-b border-black-lighter-5 pb-3 xl:w-[334px]">
+            <Link href="/berita/contoh-berita" className="line-clamp-2 text-xs font-semibold text-black transition-colors duration-200 hover:text-blue">
               {title}
             </Link>
           </li>

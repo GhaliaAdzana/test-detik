@@ -1,4 +1,6 @@
 import Link from "next/link";
+import CardImage from "@/components/ui/CardImage";
+import { cardTitleClass } from "@/components/ui/cardTitle";
 
 const stories = [
   { title: "Menag: Potensi Radikal di RI Kecil Banget tapi Kadang Itu yang Bahaya", image: "/images/story-1.webp", slug: "menag-potensi-radikal" },
@@ -10,12 +12,12 @@ const stories = [
 
 export default function FeaturedStories() {
   return (
-    <ul className="flex gap-[26px]">
+    <ul className="hidden gap-[26px] xl:flex">
       {stories.map((story) => (
         <li key={story.slug} className="w-[190px]">
-          <Link href={`/berita/${story.slug}`} className="flex flex-col gap-2">
-            <img src={story.image} alt="" className="h-[111.564px] w-[190px] rounded object-cover" />
-            <p className="text-xs text-black">{story.title}</p>
+          <Link href={`/berita/${story.slug}`} className="group flex flex-col gap-2">
+            <CardImage src={story.image} className="h-[111.564px] w-[190px] rounded" />
+            <p className={`text-xs text-black ${cardTitleClass}`}>{story.title}</p>
           </Link>
         </li>
       ))}

@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useRef } from "react";
+import CardImage from "@/components/ui/CardImage";
 
 const videos = [
   "/images/video-1.webp",
@@ -22,12 +23,12 @@ export default function VideoStrip() {
   }
 
   return (
-    <div className="relative h-[191px]">
-      <div ref={scroller} className="flex gap-3 overflow-hidden py-0.5">
+    <div className="relative h-[121px] xl:h-[191px]">
+      <div ref={scroller} className="flex gap-2 overflow-x-auto py-0.5 [scrollbar-width:none] xl:gap-3 xl:overflow-hidden [&::-webkit-scrollbar]:hidden">
         {videos.map((src, index) => (
-          <Link key={`${src}-${index}`} href="/berita/contoh-berita" className="relative h-[186.84px] w-[105px] shrink-0 overflow-hidden rounded-[5.455px]">
-            <img src={src} alt="" className="size-full object-cover" />
-            <img src="/images/icon-play.svg" alt="" width={17} height={17} className="absolute top-1.5 right-1.5" />
+          <Link key={`${src}-${index}`} href="/berita/contoh-berita" className="group relative h-[121px] w-[68px] shrink-0 xl:h-[186.84px] xl:w-[105px]">
+            <CardImage src={src} className="absolute inset-0 rounded xl:rounded-[5.455px]" />
+            <img src="/images/icon-play.svg" alt="" width={17} height={17} className="absolute top-1.5 right-1.5 z-10" />
           </Link>
         ))}
       </div>
@@ -35,7 +36,7 @@ export default function VideoStrip() {
         type="button"
         aria-label="Sebelumnya"
         onClick={() => scrollBy(-1)}
-        className="absolute top-1/2 left-0 -translate-y-1/2 rounded-full bg-white/60 p-2"
+        className="absolute top-1/2 left-0 hidden -translate-y-1/2 rounded-full bg-white/60 p-2 xl:block"
       >
         <img src="/images/icon-arrow.svg" alt="" width={18} height={18} />
       </button>
@@ -43,7 +44,7 @@ export default function VideoStrip() {
         type="button"
         aria-label="Berikutnya"
         onClick={() => scrollBy(1)}
-        className="absolute top-1/2 right-px -translate-y-1/2 rounded-full bg-white/60 p-2"
+        className="absolute top-1/2 right-px hidden -translate-y-1/2 rounded-full bg-white/60 p-2 xl:block"
       >
         <img src="/images/icon-arrow.svg" alt="" width={18} height={18} className="rotate-180" />
       </button>
