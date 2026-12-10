@@ -22,7 +22,7 @@ export default function HoegengCard() {
         <p className="text-center text-xxs font-medium tracking-label">
           Ajang Penghargaan Persembahan detikcom bersama Polri kepada sosok polisi teladan.
         </p>
-        <Link href="/" className="self-center rounded bg-yellow px-4 py-1.5 text-xxs font-semibold text-night-black">
+        <Link href="/" className="self-center rounded bg-yellow px-4 py-1.5 text-xxs font-semibold text-night-black transition-opacity duration-200 hover:opacity-80">
           Kunjungi
         </Link>
         <div className="grid grid-cols-2 gap-3">

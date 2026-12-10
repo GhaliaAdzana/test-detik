@@ -36,7 +36,7 @@ export default function VideoStrip() {
         type="button"
         aria-label="Sebelumnya"
         onClick={() => scrollBy(-1)}
-        className="absolute top-1/2 left-0 hidden -translate-y-1/2 rounded-full bg-white/60 p-2 xl:block"
+        className="absolute top-1/2 left-0 hidden -translate-y-1/2 rounded-full bg-white/60 p-2 transition-opacity duration-200 hover:opacity-80 xl:block"
       >
         <img src="/images/icon-arrow.svg" alt="" width={18} height={18} />
       </button>
@@ -44,7 +44,7 @@ export default function VideoStrip() {
         type="button"
         aria-label="Berikutnya"
         onClick={() => scrollBy(1)}
-        className="absolute top-1/2 right-px hidden -translate-y-1/2 rounded-full bg-white/60 p-2 xl:block"
+        className="absolute top-1/2 right-px hidden -translate-y-1/2 rounded-full bg-white/60 p-2 transition-opacity duration-200 hover:opacity-80 xl:block"
       >
         <img src="/images/icon-arrow.svg" alt="" width={18} height={18} className="rotate-180" />
       </button>

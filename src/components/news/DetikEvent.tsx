@@ -40,7 +40,7 @@ export default function DetikEvent() {
                 <span className="truncate">{event.date}</span>
               </p>
             </div>
-            <Link href="/" className="flex h-[37px] w-[202px] items-center justify-center rounded-lg bg-blue text-xs font-bold text-white">
+            <Link href="/" className="flex h-[37px] w-[202px] items-center justify-center rounded-lg bg-blue text-xs font-bold text-white transition-opacity duration-200 hover:opacity-80">
               Pesan Tiket
             </Link>
           </article>
@@ -48,7 +48,7 @@ export default function DetikEvent() {
       </div>
       <Link
         href="/"
-        className="flex h-8 w-[297px] max-w-[calc(100%-24px)] items-center justify-center gap-1 rounded border border-blue text-xxs font-semibold tracking-label text-blue"
+        className="flex h-8 w-[297px] max-w-[calc(100%-24px)] items-center justify-center gap-1 rounded border border-blue text-xxs font-semibold tracking-label text-blue transition-opacity duration-200 hover:opacity-80"
       >
         Tiket Lainnya
         <img src="/images/icon-arrow-event.svg" alt="" width={18} height={18} className="size-[18px]" />

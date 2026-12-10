@@ -14,7 +14,7 @@ export default function LivePopup() {
         type="button"
         onClick={() => setOpen(false)}
         aria-label="Tutup"
-        className="flex size-6 items-center justify-center rounded-full bg-black-lighter-3"
+        className="flex size-6 items-center justify-center rounded-full bg-black-lighter-3 transition-opacity duration-200 hover:opacity-80"
       >
         <img src="/images/icon-close.svg" alt="" width={24} height={24} />
       </button>

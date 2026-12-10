@@ -18,7 +18,7 @@ export default function LivePipBar() {
         <LiveBadge compact />
         <p className="text-[11px] font-extrabold leading-[15px] text-white">SE Guru Non-ASN, Akhiri Era Guru Honorer?</p>
       </div>
-      <button type="button" onClick={() => setOpen(false)} aria-label="Tutup siaran" className="absolute top-1.5 right-1.5">
+      <button type="button" onClick={() => setOpen(false)} aria-label="Tutup siaran" className="absolute top-1.5 right-1.5 transition-opacity duration-200 hover:opacity-70">
         <img src="/images/icon-close-pip.svg" alt="" width={14} height={14} />
       </button>
     </div>
