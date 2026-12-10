@@ -13,7 +13,7 @@ export default function SectionTitle({ title, href, action }: SectionTitleProps)
       <div className="flex items-end justify-between pt-3.5">
         <h2 className="text-md font-semibold text-blue">{title}</h2>
         {href && action && (
-          <Link href={href} className="flex items-center gap-2 text-xxs text-black">
+          <Link href={href} className="flex items-center gap-2 text-xxs text-black transition-colors duration-200 hover:text-blue">
             {action}
             <img src="/images/icon-chevron-right.svg" alt="" width={8} height={12} />
           </Link>

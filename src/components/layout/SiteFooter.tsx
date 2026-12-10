@@ -111,7 +111,7 @@ function SocialLinks({ size }: { size: number }) {
     <ul className="flex justify-center gap-1.5">
       {socials.map((social) => (
         <li key={social.label}>
-          <Link href="/" aria-label={social.label}>
+          <Link href="/" aria-label={social.label} className="inline-block transition-opacity duration-200 hover:opacity-80">
             <img src={social.src} alt="" width={size} height={size} />
           </Link>
         </li>
@@ -134,7 +134,7 @@ export default function SiteFooter() {
               {row.map((item, index) => (
                 <li key={item} className="flex items-center gap-[3px]">
                   {index > 0 ? <span className="size-0.5 rounded-full bg-black-lighter-2" aria-hidden="true" /> : null}
-                  <Link href="/" className="text-xxs font-medium tracking-label whitespace-nowrap text-black-lighter-2">
+                  <Link href="/" className="text-xxs font-medium tracking-label whitespace-nowrap text-black-lighter-2 transition-colors duration-200 hover:text-blue">
                     {item}
                   </Link>
                 </li>
@@ -148,7 +148,7 @@ export default function SiteFooter() {
           <ul className="flex flex-wrap items-center justify-center gap-2">
             {stores.map((store) => (
               <li key={store.alt}>
-                <Link href="/">
+                <Link href="/" className="inline-block transition-opacity duration-200 hover:opacity-80">
                   <img src={store.src} alt={store.alt} width={store.width} height={store.height} className="h-[34px] w-auto" />
                 </Link>
               </li>
@@ -179,7 +179,7 @@ export default function SiteFooter() {
                   <ul key={group[0]} className="flex flex-col gap-3">
                     {group.map((item) => (
                       <li key={item}>
-                        <Link href="/" className="text-xxs text-black">
+                        <Link href="/" className="text-xxs text-black transition-colors duration-200 hover:text-blue">
                           {item}
                         </Link>
                       </li>

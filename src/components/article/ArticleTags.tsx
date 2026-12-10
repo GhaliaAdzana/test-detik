@@ -7,7 +7,7 @@ export default function ArticleTags() {
     <ul className="flex flex-wrap gap-3">
       {tags.map((tag) => (
         <li key={tag}>
-          <Link href="/" className="block rounded bg-white-dark-2 px-3 py-2 text-xs font-semibold text-black">
+          <Link href="/" className="block rounded bg-white-dark-2 px-3 py-2 text-xs font-semibold text-black transition-colors duration-200 hover:text-blue">
             {tag}
           </Link>
         </li>

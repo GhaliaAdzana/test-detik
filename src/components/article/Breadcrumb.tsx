@@ -16,7 +16,7 @@ export default function Breadcrumb() {
             )}
             <Link
               href={crumb.href}
-              className="text-xxs font-semibold tracking-label whitespace-nowrap text-black-lighter-3"
+              className="text-xxs font-semibold tracking-label whitespace-nowrap text-black-lighter-3 transition-colors duration-200 hover:text-blue"
             >
               {crumb.label}
             </Link>

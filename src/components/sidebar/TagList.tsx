@@ -10,9 +10,9 @@ export default function TagList() {
       <ul className="flex flex-col gap-4">
         {tags.map((tag) => (
           <li key={tag}>
-            <Link href="/" className="flex items-baseline gap-2 text-sm font-semibold">
-              <span className="w-4 text-center text-black-lighter-3">#</span>
-              <span className="text-black">{tag}</span>
+            <Link href="/" className="group flex items-baseline gap-2 text-sm font-semibold">
+              <span className="w-4 text-center text-black-lighter-3 transition-colors duration-200 group-hover:text-blue">#</span>
+              <span className="text-black transition-colors duration-200 group-hover:text-blue">{tag}</span>
             </Link>
           </li>
         ))}
