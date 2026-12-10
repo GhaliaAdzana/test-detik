@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Fill/icon-play-bg" clip-path="url(#clip0_0_153)">
+<path id="Shape" d="M8 0C3.56044 0 0 3.56044 0 8C0 12.4396 3.56044 16 8 16C12.4396 16 16 12.4396 16 8C16 3.56044 12.4396 0 8 0ZM12.3077 8.74725L6.41758 12.1319C5.8022 12.4396 5.14286 12.044 5.14286 11.3846V4.61538C5.14286 3.95604 5.89011 3.6044 6.41758 3.86813L12.3077 7.25275C12.8352 7.6044 12.8352 8.3956 12.3077 8.74725Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_153">
+<rect width="16" height="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>
