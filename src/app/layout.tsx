@@ -3,6 +3,7 @@ import { Montserrat } from "next/font/google";
 import Framebar from "@/components/layout/Framebar";
 import SiteFooter from "@/components/layout/SiteFooter";
 import SiteHeader from "@/components/layout/SiteHeader";
+import LivePopup from "@/components/news/LivePopup";
 import "./globals.css";
 
 const montserrat = Montserrat({
@@ -24,6 +25,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SiteHeader />
         {children}
         <SiteFooter />
+        <LivePopup />
       </body>
     </html>
   );
