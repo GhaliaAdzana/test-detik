@@ -83,64 +83,114 @@ const socials = [
   { src: "/images/socmed-tiktok.svg", label: "TikTok" },
 ];
 
+const stores = [
+  { src: "/images/store-google.webp", alt: "Google Play", width: 98, height: 34 },
+  { src: "/images/store-apple.webp", alt: "App Store", width: 98, height: 34 },
+  { src: "/images/store-huawei.webp", alt: "AppGallery", width: 113, height: 34 },
+];
+
+const mobileLinks = [
+  ["Redaksi", "Pedoman Media Siber", "Karir", "Kotak Pos"],
+  ["Info Iklan", "Privacy Policy", "Disclaimer"],
+];
+
+function BrandMark({ logoClassName, partClassName }: { logoClassName: string; partClassName: string }) {
+  return (
+    <>
+      <img src="/images/logo-footer.webp" alt="detikcom" className={logoClassName} />
+      <p className={`flex items-center gap-2 ${partClassName}`}>
+        Part Of
+        <img src="/images/logo-network.svg" alt="detiknetwork" className="h-5 w-[95px]" />
+      </p>
+    </>
+  );
+}
+
+function SocialLinks({ size }: { size: number }) {
+  return (
+    <ul className="flex justify-center gap-1.5">
+      {socials.map((social) => (
+        <li key={social.label}>
+          <Link href="/" aria-label={social.label}>
+            <img src={social.src} alt="" width={size} height={size} />
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 export default function SiteFooter() {
   return (
     <footer className="mt-10 bg-white-dark-2">
       <div className="h-[5px] bg-blue" />
-      <Container className="flex gap-8 py-8">
-        <div className="flex w-[244px] shrink-0 flex-col items-center gap-4">
-          <img
-            src="/images/logo-footer.webp"
-            alt="detikcom"
-            className="h-[50px] w-auto object-contain"
-          />
-          <p className="flex items-center gap-2 text-xxs font-semibold">
-            Part Of
-            <img
-              src="/images/logo-network.svg"
-              alt="detiknetwork"
-              className="h-auto w-[95px]"
-            />
-          </p>
-          <p className="text-xxs">Connect With Us</p>
-          <ul className="flex gap-1.5">
-            {socials.map((social) => (
-              <li key={social.label}>
-                <Link href="/" aria-label={social.label}>
-                  <img src={social.src} alt="" width={32} height={32} />
+      <div className="flex flex-col items-center gap-6 px-[18px] py-8 text-center md:px-8 xl:hidden">
+        <div className="flex flex-col items-center gap-2">
+          <BrandMark logoClassName="h-[35px] w-auto object-contain" partClassName="text-[10px] font-semibold leading-4 text-black-lighter-2" />
+        </div>
+        <nav aria-label="Informasi" className="flex flex-col items-center gap-[5px]">
+          {mobileLinks.map((row) => (
+            <ul key={row[0]} className="flex flex-wrap items-center justify-center gap-x-[3px] gap-y-1">
+              {row.map((item, index) => (
+                <li key={item} className="flex items-center gap-[3px]">
+                  {index > 0 ? <span className="size-0.5 rounded-full bg-black-lighter-2" aria-hidden="true" /> : null}
+                  <Link href="/" className="text-xxs font-medium tracking-label whitespace-nowrap text-black-lighter-2">
+                    {item}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          ))}
+        </nav>
+        <SocialLinks size={28} />
+        <div className="flex flex-col items-center gap-4">
+          <p className="text-xxs font-medium tracking-label text-black-lighter-2">Download aplikasi detikcom</p>
+          <ul className="flex flex-wrap items-center justify-center gap-2">
+            {stores.map((store) => (
+              <li key={store.alt}>
+                <Link href="/">
+                  <img src={store.src} alt={store.alt} width={store.width} height={store.height} className="h-[34px] w-auto" />
                 </Link>
               </li>
             ))}
           </ul>
-          <p className="text-center text-xxs">
-            Copyright @ 2023 detikcom.
-            <br />
-            All right reserved
+          <p className="text-xxs font-medium tracking-label text-black-lighter-2">
+            Copyright @ 2026 detikcom, All right reserved
           </p>
         </div>
-        {columns.map((column) => (
-          <nav
-            key={column.title}
-            aria-label={column.title}
-            className="flex flex-col gap-3"
-          >
-            <p className="text-xs font-semibold text-black">{column.title}</p>
-            <div className="flex gap-6">
-              {column.groups.map((group) => (
-                <ul key={group[0]} className="flex flex-col gap-3">
-                  {group.map((item) => (
-                    <li key={item}>
-                      <Link href="/" className="text-xxs text-black">
-                        {item}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              ))}
-            </div>
-          </nav>
-        ))}
-      </Container>
+      </div>
+      <div className="hidden xl:block">
+        <Container className="flex flex-row gap-8 py-8">
+          <div className="flex w-[244px] shrink-0 flex-col items-center gap-4 text-center">
+            <BrandMark logoClassName="h-[50px] w-auto object-contain" partClassName="text-xxs font-semibold" />
+            <p className="text-xxs">Connect With Us</p>
+            <SocialLinks size={32} />
+            <p className="text-xxs">
+              Copyright @ 2023 detikcom.
+              <br />
+              All right reserved
+            </p>
+          </div>
+          {columns.map((column) => (
+            <nav key={column.title} aria-label={column.title} className="flex flex-col gap-3">
+              <p className="text-xs font-semibold text-black">{column.title}</p>
+              <div className="flex gap-6">
+                {column.groups.map((group) => (
+                  <ul key={group[0]} className="flex flex-col gap-3">
+                    {group.map((item) => (
+                      <li key={item}>
+                        <Link href="/" className="text-xxs text-black">
+                          {item}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                ))}
+              </div>
+            </nav>
+          ))}
+        </Container>
+      </div>
     </footer>
   );
 }
