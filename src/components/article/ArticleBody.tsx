@@ -6,14 +6,14 @@ const paragraph =
   "Gracenotelive melansr data bahwa Ronaldo sudah membukukan 100 kemenangan di Liga Champions. Catatan kemenangan pemain 33 tahun itu di kasta tertinggi kompetisi antarklub Eropa bahkan lebih banyak dibandingkan 136 dari 140 tim yang pernah ambil bagian di Liga Champions.";
 
 function BodyText({ children }: { children: React.ReactNode }) {
-  return <p className="font-body text-body text-black">{children}</p>;
+  return <p className="font-body text-xs text-black xl:text-body">{children}</p>;
 }
 
 export default function ArticleBody() {
   return (
-    <div className="flex w-full flex-col gap-6 xl:w-[518px]">
+    <div className="flex w-full flex-col gap-4 xl:w-[518px] xl:gap-6">
       <TableOfContents />
-      <div className="flex flex-col gap-4">
+      <div className="flex flex-col gap-3 xl:gap-4">
         <BodyText>
           <strong>Jakarta</strong> - Cristiano Ronaldo kembali membukukan catatan oke di Liga Champions. Catatan kemenangan pemain asal Portugal itu kini sudah menembus tiga digit.
         </BodyText>

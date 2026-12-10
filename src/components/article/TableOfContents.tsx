@@ -18,22 +18,22 @@ export default function TableOfContents() {
   return (
     <nav aria-label="Daftar Isi" className="w-full rounded border border-black-lighter-4 bg-white-dark-1 p-4 xl:w-[518px]">
       <button type="button" onClick={() => setOpen((value) => !value)} className="flex w-full items-center justify-between" aria-expanded={open}>
-        <span className="font-body text-body font-bold text-black">Daftar Isi</span>
+        <span className="font-body text-xs font-bold text-black xl:text-body">Daftar Isi</span>
         <img src="/images/icon-chevron-up.svg" alt="" width={24} height={24} className={open ? "" : "rotate-180"} />
       </button>
       {open && (
-        <ul className="mt-5 flex flex-col gap-1 font-body text-body text-blue">
+        <ul className="mt-4 flex flex-col gap-1 font-body text-xs text-blue xl:mt-5 xl:text-body">
           {items.map((item) => (
             <li key={item.href} className="flex items-start">
               <span className="w-6 text-center text-black">•</span>
               <div>
-                <a href={item.href} className="leading-[27px]">
+                <a href={item.href} className="leading-5 xl:leading-[27px]">
                   {item.label}
                 </a>
                 {item.children && (
                   <ol className="list-decimal pl-7">
                     {item.children.map((child) => (
-                      <li key={child} className="leading-[27px]">
+                      <li key={child} className="leading-5 xl:leading-[27px]">
                         {child}
                       </li>
                     ))}
