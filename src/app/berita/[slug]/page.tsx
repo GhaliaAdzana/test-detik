@@ -2,6 +2,7 @@ import AdSlot from "@/components/article/AdSlot";
 import ArticleActions from "@/components/article/ArticleActions";
 import ArticleBody from "@/components/article/ArticleBody";
 import ArticleTags from "@/components/article/ArticleTags";
+import Comments from "@/components/article/Comments";
 import Breadcrumb from "@/components/article/Breadcrumb";
 import RelatedNews from "@/components/article/RelatedNews";
 import Container from "@/components/layout/Container";
@@ -53,6 +54,7 @@ export default async function NewsDetailPage({ params }: PageProps<"/berita/[slu
           </div>
           <ArticleActions commentCount="124" />
           <ArticleTags />
+          <Comments />
           <div className="hidden xl:block">
             <RelatedNews />
           </div>
