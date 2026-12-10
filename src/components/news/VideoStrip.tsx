@@ -4,14 +4,14 @@ import Link from "next/link";
 import { useRef } from "react";
 
 const videos = [
-  "/images/video-1.png",
-  "/images/video-2.png",
-  "/images/video-3.png",
-  "/images/video-4.png",
-  "/images/video-1.png",
-  "/images/video-2.png",
-  "/images/video-3.png",
-  "/images/video-4.png",
+  "/images/video-1.webp",
+  "/images/video-2.webp",
+  "/images/video-3.webp",
+  "/images/video-4.webp",
+  "/images/video-1.webp",
+  "/images/video-2.webp",
+  "/images/video-3.webp",
+  "/images/video-4.webp",
 ];
 
 export default function VideoStrip() {

@@ -23,10 +23,10 @@ export default function SiteHeader() {
       <Container className="flex flex-col items-center gap-4 pt-6">
         <div className="flex h-[90px] w-full items-center justify-between">
           <Link href="/" className="block w-[284px]">
-            <img src="/images/logo-detikcom.png" alt="detikcom" className="h-[57px] w-auto" />
+            <img src="/images/logo-detikcom.webp" alt="detikcom" className="h-[57px] w-auto" />
           </Link>
           <div className="relative h-[90px] w-[728px] shrink-0 overflow-hidden">
-            <img src="/images/ad-leaderboard.png" alt="" className="size-full object-cover" />
+            <img src="/images/ad-leaderboard.webp" alt="" className="size-full object-cover" />
             <p className="absolute right-2 bottom-1 bg-white px-1 text-[14px] leading-[18px] text-black">
               <span className="font-bold">LEADERBOARD</span>{" "}
               <span>728x90px</span>
@@ -35,7 +35,7 @@ export default function SiteHeader() {
         </div>
 
         <div className="w-full overflow-hidden rounded">
-          <nav aria-label="Kanal" className="flex h-11 items-center bg-cover" style={{ backgroundImage: "url(/images/nav-gradient.png)" }}>
+          <nav aria-label="Kanal" className="flex h-11 items-center bg-cover" style={{ backgroundImage: "url(/images/nav-gradient.webp)" }}>
             {channels.map((channel, index) => (
               <Link
                 key={channel}

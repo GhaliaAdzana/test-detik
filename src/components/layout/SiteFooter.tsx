@@ -5,21 +5,71 @@ const columns = [
   {
     title: "Kategori",
     groups: [
-      ["detikNews", "detikEdukasi", "detikFinance", "detikInet", "detikHot", "detikSport", "Sepakbola", "detikOto", "detikProperti"],
-      ["detikTravel", "detikFood", "detikHealth", "Wolipop", "detikX", "20detik", "detikFoto", "detikHikmah"],
+      [
+        "detikNews",
+        "detikEdukasi",
+        "detikFinance",
+        "detikInet",
+        "detikHot",
+        "detikSport",
+        "Sepakbola",
+        "detikOto",
+        "detikProperti",
+      ],
+      [
+        "detikTravel",
+        "detikFood",
+        "detikHealth",
+        "Wolipop",
+        "detikX",
+        "20detik",
+        "detikFoto",
+        "detikHikmah",
+      ],
     ],
   },
   {
     title: "Layanan",
-    groups: [["berbuatbaik.id", "Pasangmata", "Forum", "Adsmart", "detikEvent", "Trans Snow World", "Trans Studio"]],
+    groups: [
+      [
+        "berbuatbaik.id",
+        "Pasangmata",
+        "Forum",
+        "Adsmart",
+        "detikEvent",
+        "Trans Snow World",
+        "Trans Studio",
+      ],
+    ],
   },
   {
     title: "Informasi",
-    groups: [["Redaksi", "Pedoman Media Siber", "Karir", "Kotak Pos", "Media Partner", "Info Iklan", "Privacy Policy", "Disclaimer"]],
+    groups: [
+      [
+        "Redaksi",
+        "Pedoman Media Siber",
+        "Karir",
+        "Kotak Pos",
+        "Media Partner",
+        "Info Iklan",
+        "Privacy Policy",
+        "Disclaimer",
+      ],
+    ],
   },
   {
     title: "Jaringan Media",
-    groups: [["CNN Indonesia", "CNBC Indonesia", "Haibunda", "Insertlive", "Beautynesia", "Female Daily", "CXO Media"]],
+    groups: [
+      [
+        "CNN Indonesia",
+        "CNBC Indonesia",
+        "Haibunda",
+        "Insertlive",
+        "Beautynesia",
+        "Female Daily",
+        "CXO Media",
+      ],
+    ],
   },
 ];
 
@@ -39,10 +89,18 @@ export default function SiteFooter() {
       <div className="h-[5px] bg-blue" />
       <Container className="flex gap-8 py-8">
         <div className="flex w-[244px] shrink-0 flex-col items-center gap-4">
-          <img src="/images/logo-footer.png" alt="detikcom" className="h-[50px] w-auto" />
+          <img
+            src="/images/logo-footer.webp"
+            alt="detikcom"
+            className="h-[50px] w-auto object-contain"
+          />
           <p className="flex items-center gap-2 text-xxs font-semibold">
             Part Of
-            <img src="/images/logo-network.svg" alt="detiknetwork" className="h-5 w-[95px]" />
+            <img
+              src="/images/logo-network.svg"
+              alt="detiknetwork"
+              className="h-auto w-[95px]"
+            />
           </p>
           <p className="text-xxs">Connect With Us</p>
           <ul className="flex gap-1.5">
@@ -61,7 +119,11 @@ export default function SiteFooter() {
           </p>
         </div>
         {columns.map((column) => (
-          <nav key={column.title} aria-label={column.title} className="flex flex-col gap-3">
+          <nav
+            key={column.title}
+            aria-label={column.title}
+            className="flex flex-col gap-3"
+          >
             <p className="text-xs font-semibold text-black">{column.title}</p>
             <div className="flex gap-6">
               {column.groups.map((group) => (

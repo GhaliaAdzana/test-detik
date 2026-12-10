@@ -9,7 +9,7 @@ export default function Headline() {
   return (
     <article className="overflow-hidden rounded-lg">
       <Link href="/berita/damkar-evakuasi-buaya-bekasi" className="relative block h-[390px]">
-        <img src="/images/headline.png" alt="" className="size-full object-cover" />
+        <img src="/images/headline.webp" alt="" className="size-full object-cover" />
         <div className="absolute inset-x-0 bottom-0 flex flex-col gap-2 bg-gradient-to-b from-transparent via-black/63 to-black p-4 text-white">
           <h2 className="text-xl font-semibold">
             Damkar Butuh Waktu 2 Jam Saat Evakuasi Buaya Besar dari Sawah di Bekasi
