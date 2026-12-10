@@ -1,4 +1,6 @@
 import Sidebar from "@/components/layout/Sidebar";
+import PopularList from "@/components/sidebar/PopularList";
+import TagList from "@/components/sidebar/TagList";
 import Container from "@/components/layout/Container";
 import FeaturedStories from "@/components/news/FeaturedStories";
 import Headline from "@/components/news/Headline";
@@ -10,7 +12,7 @@ import SectionTitle from "@/components/ui/SectionTitle";
 const feed = [
   {
     slug: "ppkm-darurat-jakarta",
-    image: "/images/news-1.png",
+    image: "/images/news-1.webp",
     channel: "detikNews",
     title: "Wajib Tahu! Daftar 63 Titik Penyekatan PPKM Darurat di Jakarta",
     meta: "detikNews | 20 menit yang lalu",
@@ -35,7 +37,10 @@ export default function HomePage() {
             ))}
           </ul>
         </main>
-        <Sidebar />
+        <Sidebar>
+          <TagList />
+          <PopularList />
+        </Sidebar>
       </div>
     </Container>
   );
