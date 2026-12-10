@@ -11,7 +11,7 @@ function BodyText({ children }: { children: React.ReactNode }) {
 
 export default function ArticleBody() {
   return (
-    <div className="flex w-[518px] flex-col gap-6">
+    <div className="flex w-full flex-col gap-6 xl:w-[518px]">
       <TableOfContents />
       <div className="flex flex-col gap-4">
         <BodyText>
@@ -35,7 +35,7 @@ export default function ArticleBody() {
         100 kemenangan di Liga Champions
       </h2>
       <BodyText>{paragraph}</BodyText>
-      <AdSlot width={300} height={250} label="300x250" className="mx-auto" />
+      <AdSlot width={300} height={250} className="mx-auto" />
       <BodyText>
         &quot;Kalau Beta dari Afrika Selatan ditemukan pertama, ini lebih mematikan. Beberapa kasus di Jakarta dan Bali, makanya di Bali meninggal ya, di Jakarta orang dirawat 1,5 bulan ICU orang ini kemudian selamat,&quot; ucapnya.
       </BodyText>

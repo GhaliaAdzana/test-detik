@@ -16,7 +16,7 @@ export default function TableOfContents() {
   const [open, setOpen] = useState(true);
 
   return (
-    <nav aria-label="Daftar Isi" className="w-[518px] rounded border border-black-lighter-4 bg-white-dark-1 p-4">
+    <nav aria-label="Daftar Isi" className="w-full rounded border border-black-lighter-4 bg-white-dark-1 p-4 xl:w-[518px]">
       <button type="button" onClick={() => setOpen((value) => !value)} className="flex w-full items-center justify-between" aria-expanded={open}>
         <span className="font-body text-body font-bold text-black">Daftar Isi</span>
         <img src="/images/icon-chevron-up.svg" alt="" width={24} height={24} className={open ? "" : "rotate-180"} />

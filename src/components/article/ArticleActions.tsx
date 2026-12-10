@@ -13,8 +13,8 @@ export default function ArticleActions({ commentCount, likeCount, compact = fals
   const [saved, setSaved] = useState(false);
 
   return (
-    <div className={`flex items-center ${compact ? "justify-center gap-11" : "justify-between gap-3 border-t border-black-lighter-5 pt-6"}`}>
-      <div className={`flex items-center ${compact ? "gap-10" : "flex-1 justify-between px-1"}`}>
+    <div className={`flex items-center ${compact ? "w-full justify-between gap-3 border-y border-black-lighter-5 py-1 xl:justify-center xl:gap-11 xl:border-0 xl:py-0" : "justify-between gap-3 border-t border-black-lighter-5 pt-6"}`}>
+      <div className={`flex items-center ${compact ? "flex-1 justify-between xl:flex-none xl:gap-10" : "flex-1 justify-between px-1"}`}>
         <button type="button" onClick={() => setLiked((value) => !value)} className="flex items-center gap-1.5" aria-pressed={liked}>
           <img src="/images/icon-like.svg" alt="" width={19} height={20} className={liked ? "opacity-100" : "opacity-70"} />
           {likeCount && <span className="text-xxs text-black-lighter-2">{liked ? "2K+" : likeCount}</span>}
