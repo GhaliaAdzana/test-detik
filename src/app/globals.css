@@ -37,8 +37,11 @@
 
   --color-facebook: #3b5998;
   --color-linkedin: #0077b5;
+  --color-verified: #14532d;
 
-  --font-sans: var(--font-montserrat), Arial, Helvetica, sans-serif;
+  --font-sans: var(--font-jakarta), Arial, Helvetica, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-mono: var(--font-plex), ui-monospace, monospace;
   --font-body: Helvetica, Arial, sans-serif;
 
   --text-*: initial;
